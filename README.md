@@ -61,4 +61,4 @@ click on it to see which file has a mistake.
 ## Credits
 
 Theme: [Hydejack](https://hydejack.com/) by Florian Klampfer (GPL-3.0).
-Sidebar image: NASA, ESA, CSA, STScI — "Cosmic Cliffs" in the Carina Nebula.
+Sidebar image: ESA/Euclid/Euclid Consortium/NASA — Euclid Deep Field South (70× zoom).

@@ -22,10 +22,10 @@ notes from my research, conferences, travels and photos.
       {:.figcaption}
 -->
 
-![The Cosmic Cliffs in the Carina Nebula](/assets/img/sidebar-bg.jpg)
+![Euclid Deep Field South](/assets/img/sidebar-bg.jpg)
 
-The "Cosmic Cliffs" of the Carina Nebula, seen by the James Webb Space Telescope.
-Credit: NASA, ESA, CSA, STScI.
+A 70× zoom into Euclid's Deep Field South — thousands of distant galaxies and a galaxy cluster.
+Credit: ESA/Euclid/Euclid Consortium/NASA.
 {:.figcaption}
 
 Clear skies! ✨

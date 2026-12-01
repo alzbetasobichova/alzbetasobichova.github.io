@@ -87,7 +87,9 @@ hydejack:
   post_addons:         [about, related]
   no_mark_external:    false
   no_push_state:       false
-  no_drawer:           false
+  # true = on phones the sidebar sits at the top of the page instead of sliding in
+  # from the side when you swipe (so scrolling only goes up/down)
+  no_drawer:           true
   no_navbar:           false
   no_search:           false
   no_inline_css:       false
