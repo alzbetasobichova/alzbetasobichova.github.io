@@ -1,0 +1,22 @@
+# Information about you. It appears on the Home page and under every blog post.
+author1:
+  name:              Alžbeta Šobichová
+
+  # Short bio (Markdown allowed). Edit freely!
+  about:             |
+    I'm an astrophysics student at the [Faculty of Science, Masaryk University](https://www.sci.muni.cz/en)
+    in Brno, Czech Republic. I'm interested in high-energy astrophysics —
+    accretion onto compact objects and the propagation of cosmic rays.
+
+  # Your photo (square works best). Replace the file and update both paths.
+  picture:
+    path:            /assets/img/me.svg
+
+  # Icons shown in the sidebar and under the bio.
+  # Remove the "#" in front of a line to show it; fill in your username.
+  social:
+    # email:         your.name@example.com
+    github:          alzbetasobichova
+    # linkedin:      your-linkedin-id
+    # instagram:     your-instagram-name
+    # orcid is not built-in; add it as a normal link in the bio instead
