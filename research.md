@@ -3,6 +3,7 @@ layout:      page
 title:       Research
 description: >
   Gamma-ray bursts, quantum-gravity phenomenology, and accretion onto black holes and naked singularities.
+hide_description: true
 permalink:   /research/
 ---
 

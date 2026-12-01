@@ -4,15 +4,16 @@ author1:
 
   # Short bio (Markdown allowed). Edit freely!
   about:             |
-    Master's student in astrophysics at the Department of Theoretical Physics and Astrophysics,
-    [Masaryk University](https://www.sci.muni.cz/en) in Brno. Astrophysics student with strong
-    statistical and analytical skills, a fast-learning mindset and a passion for space research.
+    I'm a master's student in astrophysics at the
+    [Department of Theoretical Physics and Astrophysics](https://utfa.sci.muni.cz/),
+    Masaryk University in Brno. My thesis is on the **Bayesian analysis of gamma-ray burst
+    time-delay measurements**, supervised by RNDr. Jakub Řípa, Ph.D.
 
-  # Your photo (square works best). Replace the file and update both paths.
+  # Your photo (square works best).
   picture:
-    path:            /assets/img/me.svg
+    path:            /assets/img/me.jpg
 
-  # Icons shown in the sidebar and under the bio.
+  # Icons shown in the sidebar.
   # Remove the "#" in front of a line to show it; fill in your username.
   social:
     email:           ali@physics.muni.cz

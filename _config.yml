@@ -19,9 +19,8 @@ description:           >
 
 keywords:              [astrophysics, gamma-ray bursts, quantum gravity, black holes, accretion, Masaryk University]
 
-# Round picture at the top of the sidebar. Replace assets/img/me.svg with your photo
-# (e.g. assets/img/me.jpg, square, ~400x400 px) and change the path here.
-logo:                  /assets/img/me.svg
+# Round picture at the top of the sidebar (square photo, ~600x600 px).
+logo:                  /assets/img/me.jpg
 
 author:
   name:                Alžbeta Šobichová
@@ -49,8 +48,8 @@ theme:                 jekyll-theme-hydejack
 # Sidebar background picture and the main colour of links/buttons.
 # Colour picker: https://www.w3schools.com/colors/colors_picker.asp
 accent_image:          /assets/img/sidebar-bg.jpg
-accent_color:          rgb(186,92,44)
-theme_color:           rgb(18,24,44)
+accent_color:          rgb(142,68,173)
+theme_color:           rgb(40,20,62)
 
 # Fonts. Headings use Impact; computers without Impact (Linux, Android)
 # get "Anton", a very similar free font. Normal text uses Libertinus Serif.
@@ -95,8 +94,8 @@ hydejack:
   hide_last_modified:  false
 
   dark_mode:
-    # Follow the visitor's light/dark setting of their phone/computer automatically
-    dynamic:           true
+    # false = always light (the custom colours are designed for a light background)
+    dynamic:           false
     # No dark-mode switch button
     icon:              false
 
