@@ -2,28 +2,38 @@
 layout:      about
 title:       Home
 description: >
-  Astrophysics at Masaryk University — research, CV and blog.
+  Master's student in astrophysics at Masaryk University, Brno.
 hide_description: true
 ---
 
-# Hi, I'm Alžbeta 👋
+# Hi, I'm Alžbeta
 
 <!--author-->
 
-Welcome to my little corner of the internet! I study astrophysics at
-**Masaryk University** in Brno ✏️ *(add your degree / year / group here)*.
+I'm a master's student in astrophysics at the **Department of Theoretical Physics and
+Astrophysics, Masaryk University** in Brno. My master's thesis is on the
+**Bayesian analysis of gamma-ray burst time-delay measurements**, supervised by
+RNDr. Jakub Řípa, Ph.D.
 
-My work focuses on **high-energy astrophysics** — how matter falls onto black holes
-and neutron stars, and how cosmic rays travel through the Universe.
-You can read more on the [Research](/research/) page.
+I'm interested in high-energy astrophysics and the phenomenology of quantum gravity,
+as well as accretion onto black holes and naked singularities.
+More on the [Research](/research/) page, and everything else in my [CV](/cv/).
 
-## On this site
+## Recent highlights
 
-* 🔭 **[Research](/research/)** — what I work on, with figures and results
-* 📄 **[CV](/cv/)** — education, experience, talks and skills
-* ✍️ **[Blog](/posts/)** — notes, travels, photos and thoughts
+* **11/2026** · ESA Datalabs Euclid Hackathon at ESAC, Spain: anomaly detection in Euclid images
+* **10/2026** · 🏆 1st place, student poster award, *Accretion onto Black hole vs Naked singularity*
+* **8/2026** · Workshop on Observational Techniques: spectroscopy with the Perek 2m telescope, Ondřejov
+* **7–8/2026** · Summer Student Program at CAMK, Warsaw: SPH simulations and GR ray tracing
+* **6/2026** · Summer School in Statistics for Astronomers XXI, Penn State (online)
 
-## Get in touch
+## Outside of science
 
-The easiest way to reach me is by e-mail ✏️ *(add it in `_data/authors.yml`)*.
-I'm always happy to talk about astrophysics, outreach or collaboration.
+* 🏍️ **Off-road riding and cars**
+* 🎨 **Impressionist paintings**
+* 🎶 **Playing music**
+* 🌿 **A huge plant lover**
+
+## Contact
+
+📧 [ali@physics.muni.cz](mailto:ali@physics.muni.cz)

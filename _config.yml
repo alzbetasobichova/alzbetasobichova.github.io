@@ -10,13 +10,14 @@ lang:                  en
 title:                 Alžbeta Šobichová
 
 # Short line under your name in the sidebar
-tagline:               Astrophysics · Masaryk University, Brno
+tagline:               Master's student in Astrophysics · Masaryk University, Brno
 
 # Used by Google & link previews (~150 characters)
 description:           >
-  Personal website of Alžbeta Šobichová — astrophysics, research, CV and blog.
+  Personal website of Alžbeta Šobichová — master's student in astrophysics at Masaryk University.
+  Research on gamma-ray bursts, quantum-gravity phenomenology and accretion onto compact objects.
 
-keywords:              [astrophysics, black holes, accretion, cosmic rays, Masaryk University]
+keywords:              [astrophysics, gamma-ray bursts, quantum gravity, black holes, accretion, Masaryk University]
 
 # Round picture at the top of the sidebar. Replace assets/img/me.svg with your photo
 # (e.g. assets/img/me.jpg, square, ~400x400 px) and change the path here.
@@ -33,19 +34,12 @@ menu:
     url:               /cv/
   - title:             Research
     url:               /research/
-  - title:             Blog
-    url:               /posts/
 
 # Links in the footer (none for now)
 legal:                 []
 
 copyright:             © 2026 Alžbeta Šobichová
 
-# How blog post web addresses look, e.g. /posts/2026-12-01-hello-world/
-permalink:             /posts/:year-:month-:day-:title/
-
-paginate:              10
-paginate_path:         /:num/
 
 
 # Theme
@@ -58,18 +52,13 @@ accent_image:          /assets/img/sidebar-bg.jpg
 accent_color:          rgb(186,92,44)
 theme_color:           rgb(18,24,44)
 
-# Nicer fonts (from Google Fonts)
-google_fonts:          Roboto+Slab:700|Noto+Sans:400,400i,700,700i
-font:                  Noto Sans, Helvetica, Arial, sans-serif
-font_heading:          Roboto Slab, Helvetica, Arial, sans-serif
+# Fonts. Headings use Impact; computers without Impact (Linux, Android)
+# get "Anton", a very similar free font. Normal text uses Libertinus Serif.
+google_fonts:          Anton|Libertinus+Serif:400,400i,700
+font:                  Libertinus Serif, Georgia, Times New Roman, serif
+font_heading:          Impact, Anton, Haettenschweiler, Arial Narrow Bold, sans-serif
 
 defaults:
-  # All blog posts use the "post" layout
-  - scope:
-      path:            ""
-      type:            posts
-    values:
-      layout:          post
   - scope:
       path:            assets/
     values:
@@ -87,9 +76,7 @@ hydejack:
   post_addons:         [about, related]
   no_mark_external:    false
   no_push_state:       false
-  # true = on phones the sidebar sits at the top of the page instead of sliding in
-  # from the side when you swipe (so scrolling only goes up/down)
-  no_drawer:           true
+  no_drawer:           false
   no_navbar:           false
   no_search:           false
   no_inline_css:       false
@@ -106,6 +93,12 @@ hydejack:
   advertise:           false
   hide_dates:          false
   hide_last_modified:  false
+
+  dark_mode:
+    # Follow the visitor's light/dark setting of their phone/computer automatically
+    dynamic:           true
+    # No dark-mode switch button
+    icon:              false
 
 
 # Files that are NOT published on the website
@@ -125,9 +118,7 @@ exclude:
 # -----------------------------------------------------------------------------------------
 plugins:
   - jekyll-default-layout
-  - jekyll-feed
   - jekyll-optional-front-matter
-  - jekyll-paginate
   - jekyll-redirect-from
   - jekyll-relative-links
   - jekyll-seo-tag

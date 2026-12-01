@@ -10,14 +10,13 @@ GitHub turns them into the website automatically every time you upload changes.
 |-------------------------------|----------------------------------------|
 | Name, menu, colours, sidebar  | `_config.yml`                          |
 | Your bio, photo, social icons | `_data/authors.yml`                    |
-| Home page                     | `index.md`                             |
-| CV page                       | `cv.md` (PDF goes to `assets/files/`)  |
+| Home page (bio, highlights, hobbies) | `index.md`                      |
+| CV page                       | `cv.md` (PDF: `assets/files/CV_Sobichova_2026.pdf`) |
 | Research page                 | `research.md` (figures → `assets/img/research/`) |
-| Blog posts                    | `_posts/YYYY-MM-DD-title.md`           |
-| Photos for posts              | `assets/img/photos/`                   |
+| Other photos                  | `assets/img/photos/`                   |
 | Sidebar background image      | `assets/img/sidebar-bg.jpg`            |
 
-Search for ✏️ to find all placeholders that still need your text.
+Search for ✏️ to find sentences that still need your own words.
 
 ## Markdown cheat-sheet
 
