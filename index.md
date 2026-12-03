@@ -7,7 +7,10 @@ hide_description: true
 
 # Hi, I'm Alžbeta
 
-<!--author-->
+I'm a master's student in astrophysics at the
+[Department of Theoretical Physics and Astrophysics](https://utfa.sci.muni.cz/),
+Masaryk University in Brno. My thesis is on the **Bayesian analysis of gamma-ray burst
+time-delay measurements**, supervised by RNDr. Jakub Řípa, Ph.D.
 
 I love statistics, simulations and big questions: does the speed of light depend on energy?
 What does matter falling onto a **black hole** or a **naked singularity** look like? I work on
@@ -25,10 +28,10 @@ Read more on the [Research](/research/) page, or see my [CV](/cv/).
 
 ## Outside of science
 
-* <span class="hobby-icon">🏍️</span> **Off-road riding & cars**
-* <span class="hobby-icon">🎨</span> **Impressionist paintings**
-* <span class="hobby-icon">🎶</span> **Playing music**
 * <span class="hobby-icon">🌿</span> **Huge plant lover**
+* <span class="hobby-icon">🎶</span> **Music & vinyls**
+* <span class="hobby-icon">🚙</span> **Off-road riding & cars**
+* <span class="hobby-icon">🧁</span> **Baking**
 {:.hobbies}
 
 ## Contact

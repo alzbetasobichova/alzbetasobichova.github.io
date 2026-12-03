@@ -15,26 +15,19 @@
 ::selection { background: rgba(142, 68, 173, 0.25); }
 
 // ---------------------------------------------------------------- Sidebar
-// Purple "nebula" tint over the background image
-.sidebar .sidebar-bg.sidebar-overlay::after {
-  background: linear-gradient(165deg,
-    rgba(27, 16, 51, 0.10) 0%,
-    rgba(88, 34, 120, 0.50) 50%,
-    rgba(12, 6, 28, 0.92) 100%);
-}
-
-// Profile photo with a glowing ring
+// Profile photo: round, no frame
 .sidebar .sidebar-about .avatar {
   width: 9rem;
   height: 9rem;
   object-fit: cover;
-  border: 3px solid rgba(255, 255, 255, 0.9);
-  box-shadow: 0 0 0 5px rgba(142, 68, 173, 0.75), 0 0 32px 6px rgba(242, 177, 52, 0.45);
-  transition: transform 300ms ease, box-shadow 300ms ease;
+  border: none;
+  box-shadow: none;
 }
-.sidebar .sidebar-about a:hover .avatar {
-  transform: scale(1.04) rotate(-2deg);
-  box-shadow: 0 0 0 5px rgba(242, 177, 52, 0.9), 0 0 40px 10px rgba(142, 68, 173, 0.6);
+
+// No menu button / top bar on computer screens: the sidebar always stays in place.
+// (On phones the button stays, because it is the way to open the menu there.)
+@media (min-width: 64em) {
+  #_navbar { display: none !important; }
 }
 
 .sidebar .sidebar-about > a.sidebar-title > h2 {
