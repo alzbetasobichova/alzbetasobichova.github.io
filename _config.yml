@@ -22,6 +22,10 @@ keywords:              [astrophysics, gamma-ray bursts, quantum gravity, black h
 # Round picture at the top of the sidebar (square photo, ~600x600 px).
 logo:                  /assets/img/me.jpg
 
+# Browser-tab icon (spiral galaxy) and the icon used when saved to a phone home screen
+favicon:               /assets/icons/favicon.ico
+apple_touch_icon:      /assets/icons/apple-touch-icon.png
+
 author:
   name:                Alžbeta Šobichová
 

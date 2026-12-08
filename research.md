@@ -82,6 +82,12 @@ high-energy gamma rays hit background photons. Such a *threshold anomaly* could 
 Universe more transparent to the highest-energy photons than expected, giving an
 astrophysical way to test quantum gravity.
 
+![Pair production: a gamma-ray photon and a background photon collide and create an electron–positron pair](/assets/img/research/pair-production.jpg){:.figure-medium width="859" height="563" loading="lazy"}
+
+Pair production: a high-energy gamma-ray photon collides with a low-energy background photon
+and creates an electron–positron pair. Drawing by my friend and colleague **Barbora Hudačková**.
+{:.figcaption}
+
 🏆 The poster *Threshold Anomaly effect in Quantum Gravity Phenomenology* won **3rd place**
 in the student award at the Student physics lectures, Masaryk University (2025).
 

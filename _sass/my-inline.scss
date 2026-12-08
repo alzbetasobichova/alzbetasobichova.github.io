@@ -36,31 +36,54 @@
 
 // ---------------------------------------------------------------- Sidebar on the RIGHT
 // (computer screens; the theme normally puts it on the left)
+// The text column sits on the left; the Euclid panel takes all the remaining space
+// on the right (at least $sidebar-width, set in _data/variables.yml).
+$ali-panel: unquote("max(#{$sidebar-width}, calc(100% - 60rem))");
+
 @media screen and (min-width: $break-point-3) {
   hy-drawer { left: auto !important; right: 0; }
-  body::before { left: auto; right: 0; }
+  body::before { display: none; }
   .content {
     margin-left: $content-margin-3;
     margin-right: $sidebar-width + $content-margin-3;
   }
 }
 @media screen and (min-width: $break-point-5) {
+  hy-drawer { width: $ali-panel !important; }
   .content {
-    margin-left: $content-margin-5;
-    margin-right: $sidebar-width + $content-margin-5;
+    max-width: 54rem;
+    margin-left: 3rem;
+    margin-right: calc(#{$ali-panel} + 3rem);
   }
 }
-@media screen and (min-width: $break-point-dynamic) {
-  .content { margin-left: auto; margin-right: auto; }
-}
 
-// Phones & small windows: the sidebar is a compact block at the TOP of the page
+// Phones & small windows: the Euclid panel fills the first screen,
+// scrolling down shows the text
 @media screen and (max-width: 63.99em) {
   hy-push-state { display: flex; flex-direction: column; }
   hy-drawer { order: -1; }
-  .sidebar { min-height: auto; padding: 2.5rem 0 1.5rem; }
+  .sidebar {
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 2rem 0 4rem;
+    &::after {
+      content: "⌄";
+      position: absolute;
+      bottom: 1.2rem;
+      left: 50%;
+      z-index: 3;
+      font-size: 2.2rem;
+      line-height: 1;
+      color: var(--ali-gold);
+      animation: ali-bounce 1.8s ease-in-out infinite;
+    }
+  }
   .content { padding-top: 3rem; }
   body::before { display: none; }
+}
+@keyframes ali-bounce {
+  0%, 100% { transform: translate(-50%, 0); opacity: .7; }
+  50%      { transform: translate(-50%, .5rem); opacity: 1; }
 }
 
 .sidebar .sidebar-about > a.sidebar-title > h2 {
@@ -292,3 +315,16 @@ footer.content::before {
   margin-bottom: 1rem;
 }
 footer.content hr:first-of-type { display: none; }
+
+// ---------------------------------------------------------------- Figures
+// Medium-size centred figure (add {:.figure-medium} after an image)
+.page img.figure-medium {
+  display: block;
+  width: 100%;
+  max-width: 34rem;
+  height: auto;
+  margin: 0 auto;
+}
+.page .figcaption {
+  text-align: center;
+}
