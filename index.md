@@ -5,7 +5,7 @@ description: >
 hide_description: true
 ---
 
-# Hi, I'm Alžbeta
+# Hi, I'm Ali
 
 I'm a master's student in astrophysics at the
 [Department of Theoretical Physics and Astrophysics](https://utfa.sci.muni.cz/),

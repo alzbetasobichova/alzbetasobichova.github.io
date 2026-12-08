@@ -75,7 +75,9 @@ hydejack:
   post_addons:         [about, related]
   no_mark_external:    false
   no_push_state:       false
-  no_drawer:           false
+  # true = the sidebar never slides; on computers it stays fixed on the right,
+  # on phones it is shown at the top of the page
+  no_drawer:           true
   no_navbar:           false
   no_search:           false
   no_inline_css:       false

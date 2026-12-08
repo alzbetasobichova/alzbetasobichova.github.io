@@ -24,10 +24,43 @@
   box-shadow: none;
 }
 
-// No menu button / top bar on computer screens: the sidebar always stays in place.
-// (On phones the button stays, because it is the way to open the menu there.)
-@media (min-width: 64em) {
-  #_navbar { display: none !important; }
+// Photo: rectangle (portrait), slightly rounded corners, no frame
+.sidebar .sidebar-about .avatar {
+  width: 12rem;
+  height: 16rem;
+  border-radius: 0.4rem;
+}
+
+// No menu button / top bar: the sidebar never slides, so it is not needed.
+#_navbar { display: none !important; }
+
+// ---------------------------------------------------------------- Sidebar on the RIGHT
+// (computer screens; the theme normally puts it on the left)
+@media screen and (min-width: $break-point-3) {
+  hy-drawer { left: auto !important; right: 0; }
+  body::before { left: auto; right: 0; }
+  .content {
+    margin-left: $content-margin-3;
+    margin-right: $sidebar-width + $content-margin-3;
+  }
+}
+@media screen and (min-width: $break-point-5) {
+  .content {
+    margin-left: $content-margin-5;
+    margin-right: $sidebar-width + $content-margin-5;
+  }
+}
+@media screen and (min-width: $break-point-dynamic) {
+  .content { margin-left: auto; margin-right: auto; }
+}
+
+// Phones & small windows: the sidebar is a compact block at the TOP of the page
+@media screen and (max-width: 63.99em) {
+  hy-push-state { display: flex; flex-direction: column; }
+  hy-drawer { order: -1; }
+  .sidebar { min-height: auto; padding: 2.5rem 0 1.5rem; }
+  .content { padding-top: 3rem; }
+  body::before { display: none; }
 }
 
 .sidebar .sidebar-about > a.sidebar-title > h2 {
