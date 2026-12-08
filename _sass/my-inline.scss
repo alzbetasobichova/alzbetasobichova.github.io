@@ -36,24 +36,17 @@
 
 // ---------------------------------------------------------------- Sidebar on the RIGHT
 // (computer screens; the theme normally puts it on the left)
-// The text column sits on the left; the Euclid panel takes all the remaining space
-// on the right (at least $sidebar-width, set in _data/variables.yml).
-$ali-panel: unquote("max(#{$sidebar-width}, calc(100% - 60rem))");
+// The text column takes the left 2/3 of the screen, the Euclid panel the right 1/3.
+$ali-panel: unquote("max(20rem, 100% / 3)");               // Euclid panel = 1/3 of the screen
+$ali-gap:   unquote("max(3rem, (200% / 3 - 60rem) / 2)");    // centres the text in the other 2/3
 
 @media screen and (min-width: $break-point-3) {
-  hy-drawer { left: auto !important; right: 0; }
+  hy-drawer { left: auto !important; right: 0; width: $ali-panel !important; }
   body::before { display: none; }
   .content {
-    margin-left: $content-margin-3;
-    margin-right: $sidebar-width + $content-margin-3;
-  }
-}
-@media screen and (min-width: $break-point-5) {
-  hy-drawer { width: $ali-panel !important; }
-  .content {
-    max-width: 54rem;
-    margin-left: 3rem;
-    margin-right: calc(#{$ali-panel} + 3rem);
+    max-width: 60rem;
+    margin-left: calc(#{$ali-gap});
+    margin-right: calc(#{$ali-panel} + #{$ali-gap});
   }
 }
 
@@ -329,4 +322,13 @@ footer.content hr:first-of-type { display: none; }
 }
 .page .figcaption {
   text-align: center;
+}
+
+// ORCID button: the theme has no ORCID icon, so draw the "iD" logo with text
+.sidebar .sidebar-social a[href*="orcid.org"] .icon-link::before {
+  content: "iD";
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: -0.02em;
 }
