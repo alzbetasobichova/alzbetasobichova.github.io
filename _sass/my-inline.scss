@@ -60,8 +60,10 @@ $ali-panel: unquote("max(#{$sidebar-width}, calc(100% - 60rem))");
 // Phones & small windows: the Euclid panel fills the first screen,
 // scrolling down shows the text
 @media screen and (max-width: 63.99em) {
-  hy-push-state { display: flex; flex-direction: column; }
-  hy-drawer { order: -1; }
+  // IDs (#_pushState, #_drawer) make these rules stronger than the theme's
+  // stylesheet, which loads later and would otherwise undo them.
+  #_pushState { display: flex !important; flex-direction: column; overflow: visible; }
+  #_drawer { order: -1; width: 100%; }
   .sidebar {
     min-height: 100vh;
     min-height: 100svh;
